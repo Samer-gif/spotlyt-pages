@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support - Spotlyt Fame</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #fff;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
+    .subtitle { font-size: 14px; color: rgba(255,255,255,0.5); margin-bottom: 32px; }
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 12px;
+    }
+    .faq-item {
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.05);
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .faq-q {
+      padding: 16px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-q:hover { background: rgba(255,255,255,0.03); }
+    .faq-arrow { font-size: 12px; color: rgba(255,255,255,0.4); transition: transform 0.2s; }
+    .faq-a {
+      display: none;
+      padding: 0 16px 16px;
+      font-size: 13px;
+      line-height: 20px;
+      color: rgba(255,255,255,0.6);
+    }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+    .faq-item.open { border-color: rgba(233,30,140,0.3); }
+    .contact-card {
+      display: flex;
+      align-items: center;
+      padding: 16px 20px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.05);
+      text-decoration: none;
+      color: #fff;
+      margin-top: 12px;
+      transition: background 0.2s;
+    }
+    .contact-card:hover { background: rgba(255,255,255,0.1); }
+    .contact-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(233,30,140,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 12px;
+      font-size: 16px;
+    }
+    .contact-label { font-size: 15px; font-weight: 500; }
+    .contact-email { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 2px; }
+    .back { display: inline-block; margin-bottom: 24px; color: rgba(255,255,255,0.5); text-decoration: none; font-size: 14px; }
+    .back:hover { color: #fff; }
+    .footer { text-align: center; padding: 40px 0; }
+    .footer-name { font-size: 18px; font-weight: 700; }
+    .footer-version { font-size: 13px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="../" class="back">&larr; Back</a>
+    <h1>Support</h1>
+    <p class="subtitle">Help Center</p>
+
+    <p class="section-label">FREQUENTLY ASKED QUESTIONS</p>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">How does the spotlight queue work? <span class="faq-arrow">&#9660;</span></div>
+      <div class="faq-a">When you tap the + button, you join the queue to be featured. Each person gets 60 seconds in the spotlight. When your turn comes, your camera activates and you go live to all viewers.</div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">How long is each spotlight turn? <span class="faq-arrow">&#9660;</span></div>
+      <div class="faq-a">Each spotlight turn lasts 60 seconds. The timer is shown on screen, and when it reaches zero, the next person in queue automatically gets their turn.</div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">Can I leave the queue after joining? <span class="faq-arrow">&#9660;</span></div>
+      <div class="faq-a">Yes! Simply tap the X button (which replaces the + button when you're in queue) to leave the queue at any time before your turn.</div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">What happens if I miss my turn? <span class="faq-arrow">&#9660;</span></div>
+      <div class="faq-a">If the app is in the background when your turn comes, your camera will still activate when you return. The timer continues even when the app is backgrounded.</div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">How do I change my profile photo? <span class="faq-arrow">&#9660;</span></div>
+      <div class="faq-a">Go to the Profile tab and tap on your profile photo. You'll be prompted to select a new photo from your library.</div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-q">Is my spotlight saved? <span class="faq-arrow">&#9660;</span></div>
+      <div class="faq-a">Currently, spotlights are live-only and not recorded. This feature may be added in a future update.</div>
+    </div>
+
+    <p class="section-label" style="margin-top: 24px;">CONTACT US</p>
+
+    <a href="mailto:support@spotlyt.app" class="contact-card">
+      <div class="contact-icon">&#9993;</div>
+      <div>
+        <div class="contact-label">Email Support</div>
+        <div class="contact-email">support@spotlyt.app</div>
+      </div>
+    </a>
+
+    <div class="footer">
+      <div class="footer-name">Spotlyt Fame</div>
+      <div class="footer-version">Version 1.0.0</div>
+    </div>
+  </div>
+</body>
+</html>
